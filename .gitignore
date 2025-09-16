@@ -35,3 +35,7 @@ Thumbs.db
 
 # Backup files
 *.backup
+
+# Large files that exceed GitHub limits
+Dashboard_design_recordings.zip
+*.zip
